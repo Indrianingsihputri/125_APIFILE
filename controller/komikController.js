@@ -52,4 +52,10 @@ async function create(req, res) {
             ? req.file.filename
             : null;
 
-        
+        const komik = await Komik.create({
+            judul,
+            sinopsis,
+            tahun_terbit,
+            gambar,
+            penulis_id
+        });
