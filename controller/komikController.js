@@ -129,6 +129,8 @@ async function update(req, res) {
                     id: genre_ids
                 }
             });
+
+            await komik.setGenre(genres);
         }
     }
 }
