@@ -10,3 +10,5 @@
 <img width="1050" height="930" alt="image" src="https://github.com/user-attachments/assets/dc999ba4-15af-4467-ac82-6978accf894c" />
 **DELETE**
 <img width="1283" height="1011" alt="image" src="https://github.com/user-attachments/assets/17319ef8-e770-4218-bf55-374bae27a4ac" />
+**Create Komik + Upload File**
+<img width="1260" height="1007" alt="image" src="https://github.com/user-attachments/assets/6799569e-a154-4657-aa8b-caff1fdd7f3c" />
