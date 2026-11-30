@@ -26,6 +26,13 @@ module.exports = (sequelize, DataTypes) => {
             allowNull: false
         }
     },{
-        
-    }
+        tableName: "komik",
+        timestamps: true
+    });
+    Komik.associate = (models) => {
+        Komik.belongsTo(models.Penulis, {
+            foreignKey: "penulis_id",
+            as: "penulis"
+        });
+    };
 };
