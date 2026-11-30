@@ -109,6 +109,6 @@ async function update(req, res) {
             genre_ids
         } = req.body
 
-        
+        const komik = await Komik.findByPk(id);
     }
 }
