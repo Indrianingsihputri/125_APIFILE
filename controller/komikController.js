@@ -161,6 +161,7 @@ async function update(req, res) {
 
 async function remove(req, res) {
     try {
-        
+        const { id } = req.params;
+        const komik = await Komik.findByPk(id);
     }
 }
