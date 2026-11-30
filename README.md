@@ -4,3 +4,5 @@
 <img width="1233" height="1006" alt="image" src="https://github.com/user-attachments/assets/126501b5-e331-4466-a86c-09ab0aaf1e3f" />
 **Create Genre**
 <img width="1237" height="1002" alt="image" src="https://github.com/user-attachments/assets/869cb192-b1a5-45f7-884c-4de313ef3a23" />
+**GET**
+<img width="1235" height="1015" alt="image" src="https://github.com/user-attachments/assets/24057391-fcb5-4cd7-a9b6-d825acf3d692" />
