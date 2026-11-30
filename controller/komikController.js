@@ -123,5 +123,12 @@ async function update(req, res) {
             tahun_terbit,
             penulis_id
         });
+        if (genre_ids) {
+            const genres = await Genre.findAll({
+                where: {
+                    id: genre_ids
+                }
+            });
+        }
     }
 }
