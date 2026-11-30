@@ -8,4 +8,5 @@
 <img width="1235" height="1015" alt="image" src="https://github.com/user-attachments/assets/24057391-fcb5-4cd7-a9b6-d825acf3d692" />
 **UPDATE**
 <img width="1050" height="930" alt="image" src="https://github.com/user-attachments/assets/dc999ba4-15af-4467-ac82-6978accf894c" />
-
+**DELETE**
+<img width="1283" height="1011" alt="image" src="https://github.com/user-attachments/assets/17319ef8-e770-4218-bf55-374bae27a4ac" />
