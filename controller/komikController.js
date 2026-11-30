@@ -152,5 +152,9 @@ async function update(req, res) {
             message: "Komik berhasil diperbarui.",
             data: result
         });
+    } catch (error) {
+        return res.status(500).json({
+            message: error.message
+        });
     }
 }
