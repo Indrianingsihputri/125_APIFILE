@@ -110,5 +110,18 @@ async function update(req, res) {
         } = req.body
 
         const komik = await Komik.findByPk(id);
+
+        if (!komik) {
+            return res.status(404).json({
+                message: "Komik tidak ditemukan."
+            });
+        }
+
+        await komik.update({
+            judul,
+            sinopsis,
+            tahun_terbit,
+            penulis_id
+        });
     }
 }
