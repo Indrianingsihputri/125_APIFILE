@@ -6,3 +6,5 @@
 <img width="1237" height="1002" alt="image" src="https://github.com/user-attachments/assets/869cb192-b1a5-45f7-884c-4de313ef3a23" />
 **GET**
 <img width="1235" height="1015" alt="image" src="https://github.com/user-attachments/assets/24057391-fcb5-4cd7-a9b6-d825acf3d692" />
+**UPDATE**
+![Uploading image.png…]()
