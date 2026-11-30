@@ -90,4 +90,25 @@ async function create(req, res) {
             message: "Komik berhasil ditambahkan.",
             data: result
         });
+    } catch (error) {
+        return res.status(500).json({
+            message: error.message
+        });
     }
+}
+
+async function update(req, res) {
+    try{
+        const {id} = req.params
+
+        const {
+            judul,
+            sinopsis,
+            tahun_terbit,
+            penulisan,
+            genre_ids
+        } = req.body
+
+        
+    }
+}
