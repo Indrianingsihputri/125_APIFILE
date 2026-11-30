@@ -148,5 +148,9 @@ async function update(req, res) {
                 }
             ]
         });
+        return res.status(200).json({
+            message: "Komik berhasil diperbarui.",
+            data: result
+        });
     }
 }
