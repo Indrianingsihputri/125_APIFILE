@@ -59,3 +59,29 @@ async function create(req, res) {
             gambar,
             penulis_id
         });
+
+        if (genre_ids && genre_ids.length > 0) {
+            const genres = await Genre.findAll({
+                where: {
+                    id: genre_ids
+                }
+            });
+
+            await komik.setGenre(genres);
+        }
+
+        const result = await Komik.findByPk(komik.id, {
+            include: [
+                {
+                model: Penulis,
+                as: "penulis"
+                },
+                {
+                model: Genre,
+                    as: "genre",
+                    through: {
+                        attributes: []
+                    }
+                }
+            ]
+        });
